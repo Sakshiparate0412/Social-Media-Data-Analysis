@@ -1,1 +1,3 @@
 # Social-Media-Data-Analysis
+This project analyzes large-scale social media data from Twitter to extract insights into user behavior, trending topics, and public sentiment. Using data preprocessing, exploratory data analysis, and NLP techniques, the project studies tweet content, hashtags, retweets, likes, and user interactions. Sentiment analysis and topic modeling help identify public opinions and emerging trends, while visualizations highlight engagement patterns over time. The project demonstrates practical applications of data science, machine learning, and text analytics for understanding real-world social media dynamics.
+Technologies Used:- Python
